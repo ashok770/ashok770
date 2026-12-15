@@ -34,3 +34,28 @@ AI-powered Security Solutions
 BUILD  |  LEARN  |  SECURE  |  INNOVATE
 ```
 
+### 🛠️ Tech Stack & Tools
+
+**Programming & Development**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cpp,js,html,css,react,nodejs,express,mongodb,mysql" />
+</p>
+
+**Cybersecurity & Networking**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nmap-214478?style=flat-square" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" />
+  <img src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=flat-square&logo=owasp&logoColor=white" />
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=flat-square" />
+</p>
+
+**Tools & Environment**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,git,github,vscode,docker" />
+</p>
+
