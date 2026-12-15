@@ -59,3 +59,12 @@ BUILD  |  LEARN  |  SECURE  |  INNOVATE
   <img src="https://skillicons.dev/icons?i=linux,git,github,vscode,docker" />
 </p>
 
+
+---
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ashok770&show_icons=true&theme=transparent&hide_border=true&title_color=2ea043&icon_color=2ea043&text_color=8b949e" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashok770&layout=compact&theme=transparent&hide_border=true&title_color=2ea043&text_color=8b949e" />
+</p>
